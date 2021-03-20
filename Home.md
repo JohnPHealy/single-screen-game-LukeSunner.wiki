@@ -11,6 +11,7 @@ I wanted my level to include a lot of jumps to give the player a challenge whils
 
 As you can see above this was the first white boxing design that I went with. I wanted the level to be interesting with different shapes with different platforms etc. I also had to find places around the level to place enemies and coins so that they are dispersed around rather than clumped together. This also gives me the opportunity to be able to use all the map.  
 
+### Changes made
 ![](https://github.com/JohnPHealy/single-screen-game-LukeSunner/blob/main/2DDemo/Wiki/Final%20sketch.jpg) 
 
 After all of the white boxing was completed, I decided to create my own art assets to use within the project. I made assets to fill in the white boxing. I created all the art on Photoshop and imported it into the unity project.  
