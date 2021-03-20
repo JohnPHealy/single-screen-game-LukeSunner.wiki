@@ -1,6 +1,6 @@
 # Single Screen Game  
 
-* * * Level Concepts 
+## Level Concepts 
 
 I wanted my level to include a lot of jumps to give the player a challenge whilst keeping the player occupied. I also wanted my level to include vibrant colours and stand out textures. I also wanted my level to include a little exploration. This is so that the player is not going in one straight line to complete the level. I wanted enemies included within the level and collectibles such as a coin.  
 
